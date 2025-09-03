@@ -1,5 +1,5 @@
 function TestComponent() {
-  return <p>This is the Test Component</p>;
+  return <p title="time video">This is the Test Component</p>;
 }
 
 export default TestComponent;
